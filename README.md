@@ -1,91 +1,93 @@
-<h1 align="center">👨‍💻 Darwin Sebastian Ortiz Caballero</h1>
+<div align="center">
 
-<p align="center">
-  <b>Desarrollador Full Stack Java</b><br/>
-  Bogotá D.C, Colombia 🇨🇴
-</p>
+# Darwin Sebastian Ortiz Caballero
+
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Full+Stack+Developer;Backend+Java;Frontend+React;IA+en+mi+workflow&font=Fira+Code&center=true&color=ff1a2e&width=460&height=45&duration=4000&pause=1200)](https://git.io/typing-svg)
+
+📍 Bogotá D.C, Colombia 🇨🇴
+
+[![GitHub](https://img.shields.io/badge/GitHub-IDarwinOrtizI-ff1a2e?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)](https://github.com/IDarwinOrtizI)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-darwin--ortiz--full--stack-ff1a2e?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000)](https://www.linkedin.com/in/darwin-ortiz-full-stack)
+[![Gmail](https://img.shields.io/badge/Gmail-sebastiancaballero0811-ff1a2e?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000)](mailto:sebastiancaballero0811@gmail.com)
+
+</div>
 
 ---
 
-<img align="right" width="260" alt="Darwin" src="https://i.imgur.com/pZrym53.gif"/>
+<div align="center">
+  <img src="./assets/dragon.gif" width="420" alt="Dragón rojo"/>
+</div>
 
-##  Sobre mí
+## 👨‍💻 Sobre mí
 
 Soy **Tecnólogo en Análisis y Desarrollo de Software**, enfocado en el desarrollo **Full Stack con Java**.
-Tengo experiencia construyendo aplicaciones web completas utilizando **Spring Boot, bases de datos relacionales y frontend moderno**, aplicando buenas prácticas y metodologías ágiles.
+Tengo experiencia construyendo aplicaciones web completas con **Spring Boot, bases de datos relacionales y frontend moderno**, aplicando buenas prácticas y metodologías ágiles. Hoy incorporo **IA** a mi flujo para prototipar y revisar más rápido.
 
----
+## 🛠️ Stack Tecnológico
 
-##  Stack Tecnológico
+### Lenguajes
+![Java](https://img.shields.io/badge/Java-ff1a2e?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=000000)
+![Python](https://img.shields.io/badge/Python-ff1a2e?style=for-the-badge&logo=python&logoColor=white&labelColor=000000)
+![JavaScript](https://img.shields.io/badge/JavaScript-ff1a2e?style=for-the-badge&logo=javascript&logoColor=white&labelColor=000000)
+![HTML5](https://img.shields.io/badge/HTML5-ff1a2e?style=for-the-badge&logo=html5&logoColor=white&labelColor=000000)
+![CSS3](https://img.shields.io/badge/CSS3-ff1a2e?style=for-the-badge&logo=css3&logoColor=white&labelColor=000000)
 
-###  Lenguajes
-<p>
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-</p>
+### Frameworks & Herramientas
+![React](https://img.shields.io/badge/React-ff1a2e?style=for-the-badge&logo=react&logoColor=white&labelColor=000000)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-ff1a2e?style=for-the-badge&logo=spring-boot&logoColor=white&labelColor=000000)
+![Django](https://img.shields.io/badge/Django-ff1a2e?style=for-the-badge&logo=django&logoColor=white&labelColor=000000)
+![AWS](https://img.shields.io/badge/AWS-ff1a2e?style=for-the-badge&logo=amazon-aws&logoColor=white&labelColor=000000)
+![MySQL](https://img.shields.io/badge/MySQL-ff1a2e?style=for-the-badge&logo=mysql&logoColor=white&labelColor=000000)
+![Supabase](https://img.shields.io/badge/Supabase-ff1a2e?style=for-the-badge&logo=supabase&logoColor=white&labelColor=000000)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-ff1a2e?style=for-the-badge&logo=bootstrap&logoColor=white&labelColor=000000)
 
-###  Frameworks & Herramientas
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-</p>
-
-### Otros
-- Git & GitHub  
-- Metodologías ágiles (**Scrum**)  
-- Despliegue en la nube (Render / AWS)
-
----
+### IA
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-ff1a2e?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)
+![LLMs](https://img.shields.io/badge/LLMs-ff1a2e?style=for-the-badge&logo=openai&logoColor=white&labelColor=000000)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-ff1a2e?style=for-the-badge&logo=openai&logoColor=white&labelColor=000000)
 
 ## 📂 Proyectos Destacados
 
 ### 🌱 TierraVivaa
 **Desarrollador Full Stack**
-
 - Arquitectura completa (Frontend + Backend + MySQL)
 - +5 módulos funcionales implementados
 - Reducción de errores en flujo de usuario (~30%)
 - Panel de administración optimizado (~40% eficiencia)
 - Diseño responsive (100% adaptable)
 
----
-
 ### 🎮 WorkShakePoli
 **Desarrollador Full Stack**
-
 - Sistema dinámico de interacción (contador en tiempo real)
-- Actualizacion de la sopa de letras desde la base de datos 
+- Actualización de la sopa de letras desde la base de datos
 - Optimización de rendimiento y carga (~25%)
 
----
+<div align="center">
+  <img src="./assets/ichigo.gif" width="340" alt="Ichigo"/>
+</div>
 
 ## 📊 Estadísticas de GitHub
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=IDarwinOrtizI&show_icons=true&theme=transparent" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=IDarwinOrtizI&layout=compact&theme=transparent" height="160"/>
-</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=IDarwinOrtizI&show_icons=true&theme=transparent&bg_color=000000&title_color=ff1a2e&text_color=ffffff&icon_color=ff1a2e&border_color=ff1a2e&hide_border=true" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=IDarwinOrtizI&layout=compact&theme=transparent&bg_color=000000&title_color=ff1a2e&text_color=ffffff&border_color=ff1a2e&hide_border=true" height="160"/>
+</div>
 
----
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=IDarwinOrtizI&background=000000&ring=ff1a2e&fire=ff1a2e&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff1a2e&sideLabels=ff1a2e&dates=888888"/>
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IDarwinOrtizI/IDarwinOrtizI/output/github-snake-dark.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/IDarwinOrtizI/IDarwinOrtizI/output/github-snake.svg" width="100%" />
+</picture>
 
 ## 📬 Contacto
 
-<p align="center">
-  <a href="mailto:sebastiancaballero0811@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/darwin-ortiz-full-stack">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
+<div align="center">
+  <a href="mailto:sebastiancaballero0811@gmail.com"><img src="https://img.shields.io/badge/Gmail-ff1a2e?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000"/></a>
+  <a href="https://www.linkedin.com/in/darwin-ortiz-full-stack"><img src="https://img.shields.io/badge/LinkedIn-ff1a2e?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000"/></a>
+</div>
 
 ---
 

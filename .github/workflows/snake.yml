@@ -1,0 +1,25 @@
+name: generate-snake
+on:
+  push:
+    branches: [ main ]
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?color_dots=#1a1a1f,#3a0f14,#5a1420,#7a1a28,#ff1a2e&color_snake=#ff1a2e
+            dist/github-snake-dark.svg?color_dots=#1a1a1f,#3a0f14,#5a1420,#7a1a28,#ff1a2e&color_snake=#ff1a2e
+      - uses: crazy-max/ghaction-github-pages@v3
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
