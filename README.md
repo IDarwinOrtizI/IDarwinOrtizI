@@ -15,7 +15,7 @@
 ---
 
 <div align="center">
-  <img src="./assets/dragon.gif" width="420" alt="Dragón rojo"/>
+  <img src="./assets/dragon.gif" width="480" alt="Dragón infernal"/>
 </div>
 
 ## 👨‍💻 Sobre mí
