@@ -1,8 +1,8 @@
 <div align="center">
 
-# Darwin Sebastian Ortiz Caballero
+<img src="./assets/banner-hero.svg" width="100%" alt="Darwin Ortiz — Full Stack Developer"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Full+Stack+Developer;Backend+Java;Frontend+React;IA+en+mi+workflow&font=Fira+Code&center=true&color=ff1a2e&width=460&height=45&duration=4000&pause=1200)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Backend+Java;Frontend+React;Spring+Boot;IA+en+mi+workflow&font=Fira+Code&center=true&color=ff1a2e&width=460&height=45&duration=4000&pause=1200)](https://git.io/typing-svg)
 
 📍 Bogotá D.C, Colombia 🇨🇴
 
@@ -12,18 +12,20 @@
 
 </div>
 
----
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt=""/>
+</div>
 
 <div align="center">
   <img src="./assets/dragon.gif" width="480" alt="Dragón infernal"/>
 </div>
 
-## 👨‍💻 Sobre mí
+<img src="./assets/sec-sobre-mi.svg" width="100%" alt="Sobre mí"/>
 
 Soy **Tecnólogo en Análisis y Desarrollo de Software**, enfocado en el desarrollo **Full Stack con Java**.
 Tengo experiencia construyendo aplicaciones web completas con **Spring Boot, bases de datos relacionales y frontend moderno**, aplicando buenas prácticas y metodologías ágiles. Hoy incorporo **IA** a mi flujo para prototipar y revisar más rápido.
 
-## 🛠️ Stack Tecnológico
+<img src="./assets/sec-stack.svg" width="100%" alt="Stack Tecnológico"/>
 
 ### Lenguajes
 ![Java](https://img.shields.io/badge/Java-ff1a2e?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=000000)
@@ -46,7 +48,7 @@ Tengo experiencia construyendo aplicaciones web completas con **Spring Boot, bas
 ![LLMs](https://img.shields.io/badge/LLMs-ff1a2e?style=for-the-badge&logo=openai&logoColor=white&labelColor=000000)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-ff1a2e?style=for-the-badge&logo=openai&logoColor=white&labelColor=000000)
 
-## 📂 Proyectos Destacados
+<img src="./assets/sec-proyectos.svg" width="100%" alt="Proyectos Destacados"/>
 
 ### 🌱 TierraVivaa
 **Desarrollador Full Stack**
@@ -66,7 +68,7 @@ Tengo experiencia construyendo aplicaciones web completas con **Spring Boot, bas
   <img src="./assets/ichigo.gif" width="340" alt="Ichigo"/>
 </div>
 
-## 📊 Estadísticas de GitHub
+<img src="./assets/sec-estadisticas.svg" width="100%" alt="Estadísticas de GitHub"/>
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=IDarwinOrtizI&show_icons=true&theme=transparent&bg_color=000000&title_color=ff1a2e&text_color=ffffff&icon_color=ff1a2e&border_color=ff1a2e&hide_border=true" height="160"/>
@@ -82,7 +84,7 @@ Tengo experiencia construyendo aplicaciones web completas con **Spring Boot, bas
   <img alt="contribution snake" src="https://raw.githubusercontent.com/IDarwinOrtizI/IDarwinOrtizI/output/github-snake.svg" width="100%" />
 </picture>
 
-## 🏆 Logros
+<img src="./assets/sec-logros.svg" width="100%" alt="Logros"/>
 
 <div align="center">
   <img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="120" alt="Quickdraw"/>
@@ -92,7 +94,7 @@ Tengo experiencia construyendo aplicaciones web completas con **Spring Boot, bas
 
 <sub><em>Colaborá para desbloquear más: Pull Shark (2 PRs mergeados), YOLO (merge sin review), Starstruck (repo con 16 ⭐)…</em></sub>
 
-## 📬 Contacto
+<img src="./assets/sec-contacto.svg" width="100%" alt="Contacto"/>
 
 <div align="center">
   <a href="mailto:sebastiancaballero0811@gmail.com"><img src="https://img.shields.io/badge/Gmail-ff1a2e?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000"/></a>

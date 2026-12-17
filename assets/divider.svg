@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="16" viewBox="0 0 880 16" role="img" aria-label="divider">
+  <line x1="0" y1="8" x2="420" y2="8" stroke="#ff1a2e" stroke-opacity="0.45" stroke-width="1"/>
+  <line x1="460" y1="8" x2="880" y2="8" stroke="#ff1a2e" stroke-opacity="0.45" stroke-width="1"/>
+  <rect x="434" y="3" width="10" height="10" fill="#ff1a2e" transform="rotate(45 439 8)"/>
+</svg>
