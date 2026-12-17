@@ -12,8 +12,8 @@
   </defs>
   <rect width="880" height="170" fill="#060607"/>
   <rect width="880" height="170" fill="url(#hbg)"/>
-  <text x="440" y="88" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="47" font-weight="900" fill="#ff1a2e" filter="url(#glow)" opacity="0.85">DARWIN ORTIZ</text>
-  <text x="440" y="90" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="47" font-weight="900" fill="#ffffff">DARWIN ORTIZ</text>
-  <text x="440" y="134" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#ff4d5e" style="letter-spacing:5px">FULL STACK DEVELOPER</text>
+  <text x="440" y="88" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', monospace" font-size="47" font-weight="900" fill="#ff1a2e" filter="url(#glow)" opacity="0.85" style="letter-spacing:2px">DARWIN ORTIZ</text>
+  <text x="440" y="90" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', monospace" font-size="47" font-weight="900" fill="#ffffff" style="letter-spacing:2px">DARWIN ORTIZ</text>
+  <text x="440" y="134" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', monospace" font-size="19" font-weight="700" fill="#ff4d5e" style="letter-spacing:5px">FULL STACK DEVELOPER</text>
   <line x1="360" y1="148" x2="520" y2="148" stroke="#ff1a2e" stroke-width="2"/>
 </svg>
