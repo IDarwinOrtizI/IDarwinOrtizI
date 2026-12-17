@@ -82,6 +82,16 @@ Tengo experiencia construyendo aplicaciones web completas con **Spring Boot, bas
   <img alt="contribution snake" src="https://raw.githubusercontent.com/IDarwinOrtizI/IDarwinOrtizI/output/github-snake.svg" width="100%" />
 </picture>
 
+## 🏆 Logros
+
+<div align="center">
+  <img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="120" alt="Quickdraw"/>
+  <br/>
+  <sub><b>Quickdraw</b> — cerraste un issue o PR en menos de 5 minutos ⚡</sub>
+</div>
+
+<sub><em>Colaborá para desbloquear más: Pull Shark (2 PRs mergeados), YOLO (merge sin review), Starstruck (repo con 16 ⭐)…</em></sub>
+
 ## 📬 Contacto
 
 <div align="center">
